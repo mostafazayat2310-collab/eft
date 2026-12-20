@@ -61,7 +61,7 @@ class EFootballOptimizer(private val context: Context) {
 
         // 3. Fallback device_config game_overlay for Android 14 compatibility
         val overlayValue = "mode=2,downscaleFactor=$downscaleStr,fps=${profile.targetFps}"
-        val devCfgRes = ShizukuShell.run("cmd device_config put game_overlay $pkg "$overlayValue"")
+        val devCfgRes = ShizukuShell.run("cmd device_config put game_overlay $pkg \"$overlayValue\"")
         logs += formatResult("DeviceConfig(game_overlay)", devCfgRes.isSuccess, devCfgRes.stdout, devCfgRes.stderr)
 
         // 4. Refresh rate lock
