@@ -568,15 +568,13 @@ private fun SettingsPanel(
                 Column(modifier = Modifier.padding(14.dp)) {
                     Text("خطوات تشغيل Shizuku بدون روت", color = PitchGreen, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                     Spacer(modifier = Modifier.height(6.dp))
-                   Text(
-                        text = "1. ثبّت تطبيق Shizuku على الموبايل.\n" +
-                               "2. فعّل خيارات المطور ثم Wireless Debugging.\n" +
-                               "3. اربط Shizuku وشغّله من داخله.\n" +
-                               "4. ارجع لـ eF-Turbo واضغط منح الصلاحية.",
-                        color = TextSecondary,
-                        fontSize = 12.sp,
-                        lineHeight = 19.sp
-                    )
+                    Text(
+                        text = listOf(
+                            "1. ثبّت تطبيق Shizuku على الموبايل.",
+                            "2. فعّل خيارات المطور ثم Wireless Debugging.",
+                            "3. اربط Shizuku وشغّله من داخله.",
+                            "4. ارجع لـ eF-Turbo واضغط منح الصلاحية."
+                        ).joinToString("\n"),
                         color = TextSecondary,
                         fontSize = 12.sp,
                         lineHeight = 19.sp
