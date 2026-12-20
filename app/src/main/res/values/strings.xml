@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">eF-Turbo</string>
+    <string name="hud_notification_channel">مراقب الأداء العائم</string>
+</resources>
